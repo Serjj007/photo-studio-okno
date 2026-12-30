@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фотостудия «Окно» — аренда зала и оборудования</title>
+  <meta name="description" content="Учебный сайт фотостудии «Окно»: стоимость аренды зала «Светлый» и гримёрного места, онлайн-расчёт и заявка на съёмку.">
+  <meta name="theme-color" content="#1e324a">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#pricing">Перейти к содержанию</a>
+
+  <header class="topbar container">
+    <a class="topbar__brand" href="#top">Сайт студии</a>
+    <span class="topbar__label">Учебный пример</span>
+  </header>
+
+  <main>
+    <!-- Обложка и прайс -->
+    <section class="container" aria-labelledby="hero-title">
+      <article class="studio-card">
+        <div class="hero">
+          <div class="hero__art" aria-hidden="true">
+            <img src="assets/img/studio.svg" width="560" height="280" alt="">
+          </div>
+
+          <div class="hero__panel">
+            <div class="hero__content">
+              <h1 class="hero__title" id="hero-title">Фотостудия «Окно»</h1>
+              <p class="hero__subtitle">Аренда зала и оборудования</p>
+            </div>
+          </div>
+        </div>
+
+        <ul class="pricing" id="pricing" aria-label="Стоимость аренды">
+          <li>
+            <button class="price-row" type="button" data-tariff="weekday" title="Выбрать тариф и перейти к заявке">
+              <span class="price-row__name">Зал «Светлый» <span class="price-row__dot">·</span> будни</span>
+              <span class="price-row__price">2&nbsp;000&nbsp;₽<span class="price-row__unit">/час</span></span>
+            </button>
+          </li>
+          <li>
+            <button class="price-row" type="button" data-tariff="weekend" title="Выбрать тариф и перейти к заявке">
+              <span class="price-row__name">Зал «Светлый» <span class="price-row__dot">·</span> выходные</span>
+              <span class="price-row__price">3&nbsp;000&nbsp;₽<span class="price-row__unit">/час</span></span>
+            </button>
+          </li>
+          <li>
+            <button class="price-row" type="button" data-tariff="makeup" title="Добавить гримёрное место в заявку">
+              <span class="price-row__name">Гримёрное место</span>
+              <span class="price-row__price">500&nbsp;₽<span class="price-row__unit">/час</span></span>
+            </button>
+          </li>
+        </ul>
+      </article>
+
+      <p class="section-note">Раздел «Стоимость аренды»</p>
+    </section>
+
+    <!-- Калькулятор и заявка -->
+    <section class="booking container" id="booking" aria-labelledby="booking-title">
+      <div class="booking__intro">
+        <p class="eyebrow">Бронирование</p>
+        <h2 class="booking__title" id="booking-title">Забронируйте студию <span class="text-accent">за пару минут</span></h2>
+        <p class="booking__lead">Выберите тариф, дату и длительность съёмки. Стоимость посчитается автоматически — вместе с гримёрным местом, если оно нужно.</p>
+
+        <ol class="steps" aria-label="Как оформить заявку">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">1</span>
+            <div>
+              <h3>Соберите заказ</h3>
+              <p>Тариф, дата, количество часов и гримёрное место.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">2</span>
+            <div>
+              <h3>Проверьте расчёт</h3>
+              <p>Итоговая сумма обновляется сразу при любом изменении.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">3</span>
+            <div>
+              <h3>Отправьте заявку</h3>
+              <p>Форма покажет краткий итог. Данные не уходят на сервер — это учебный пример.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="contact-card">
+          <span class="contact-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 4h3.6l1.8 4.5-2.2 1.4a11.6 11.6 0 0 0 5.9 5.9l1.4-2.2L20 15.4V19a2 2 0 0 1-2 2A15.8 15.8 0 0 1 3 6a2 2 0 0 1 2-2Z"/>
+            </svg>
+          </span>
+          <div class="contact-card__text">
+            <span class="contact-card__label">Вопросы по бронированию</span>
+            <a href="tel:+79990000000">+7 (999) 000-00-00</a>
+            <span class="contact-card__hint">Ежедневно с 09:00 до 22:00 · учебный номер</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-form">
+        <form id="booking-form" novalidate>
+          <div id="form-body">
+            <div class="form-head">
+              <div>
+                <h3>Заявка на аренду</h3>
+                <p>Заполните форму — это займёт меньше минуты.</p>
+              </div>
+              <span class="pill">Онлайн-расчёт</span>
+            </div>
+
+            <fieldset class="tariff">
+              <legend class="field-label">Тариф</legend>
+              <div class="tariff__options">
+                <label class="tariff-option">
+                  <input type="radio" name="tariff" value="weekday" aria-describedby="tariff-hint" checked>
+                  <span class="tariff-option__body">
+                    <span class="tariff-option__title">Будни</span>
+                    <span class="tariff-option__meta">2&nbsp;000&nbsp;₽/час</span>
+                  </span>
+                </label>
+                <label class="tariff-option">
+                  <input type="radio" name="tariff" value="weekend" aria-describedby="tariff-hint">
+                  <span class="tariff-option__body">
+                    <span class="tariff-option__title">Выходные</span>
+                    <span class="tariff-option__meta">3&nbsp;000&nbsp;₽/час</span>
+                  </span>
+                </label>
+              </div>
+              <p class="tariff-hint" id="tariff-hint">Выберите дату — подставим тариф буднего или выходного дня.</p>
+            </fieldset>
+
+            <div class="form-grid">
+              <div class="field" id="field-date">
+                <label for="date">Дата съёмки</label>
+                <input type="date" id="date" name="date" required aria-describedby="date-error">
+                <p class="field__error" id="date-error">Выберите дату съёмки.</p>
+              </div>
+
+              <div class="field">
+                <label for="duration">Длительность</label>
+                <div class="select-wrap">
+                  <select id="duration" name="duration">
+                    <option value="1" selected>1 час</option>
+                    <option value="2">2 часа</option>
+                    <option value="3">3 часа</option>
+                    <option value="4">4 часа</option>
+                    <option value="5">5 часов</option>
+                    <option value="6">6 часов</option>
+                    <option value="7">7 часов</option>
+                    <option value="8">8 часов</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <label class="check-row" for="makeup">
+              <input type="checkbox" id="makeup" name="makeup">
+              <span class="check-row__main">
+                <span class="check-row__box" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 8.4 3.2 3.2L13 4.8"/>
+                  </svg>
+                </span>
+                <span class="check-row__title">Гримёрное место</span>
+              </span>
+              <span class="check-row__price">+ 500&nbsp;₽/час</span>
+            </label>
+
+            <div class="form-grid">
+              <div class="field" id="field-name">
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Например, Анна" required aria-describedby="name-error">
+                <p class="field__error" id="name-error">Напишите, как к вам обращаться.</p>
+              </div>
+
+              <div class="field" id="field-phone">
+                <label for="phone">Телефон</label>
+                <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (999) 000-00-00" required aria-describedby="phone-error">
+                <p class="field__error" id="phone-error">Укажите телефон полностью.</p>
+              </div>
+            </div>
+
+            <div class="total-box" aria-live="polite" aria-atomic="true">
+              <div class="total-box__info">
+                <span class="total-box__caption" id="total-caption">Итого за 1 час</span>
+                <span class="total-box__breakdown" id="total-breakdown">2&nbsp;000&nbsp;₽/час</span>
+              </div>
+              <span class="total-box__value" id="total-value">2&nbsp;000&nbsp;₽</span>
+            </div>
+
+            <button class="btn" type="submit">
+              Отправить заявку
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+
+            <p class="form-note">Это учебный пример: данные не отправляются на сервер и никуда не сохраняются.</p>
+          </div>
+
+          <div class="form-success" id="form-success" role="status" aria-live="polite" tabindex="-1" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m5 12.5 4.5 4.5L19 7.5"/>
+              </svg>
+            </div>
+            <p class="eyebrow">Готово</p>
+            <h3 id="success-title" tabindex="-1">Заявка сформирована</h3>
+            <p class="form-success__lead">Спасибо, <strong id="success-name">Анна</strong>! Проверьте детали:</p>
+
+            <dl class="success-summary">
+              <div>
+                <dt>Тариф</dt>
+                <dd id="success-tariff">Зал «Светлый» · будни</dd>
+              </div>
+              <div>
+                <dt>Дата</dt>
+                <dd id="success-date">—</dd>
+              </div>
+              <div>
+                <dt>Длительность</dt>
+                <dd id="success-duration">1 час</dd>
+              </div>
+              <div>
+                <dt>Гримёрное место</dt>
+                <dd id="success-makeup">Нет</dd>
+              </div>
+              <div class="success-summary__total">
+                <dt>Итого</dt>
+                <dd id="success-total">2&nbsp;000&nbsp;₽</dd>
+              </div>
+            </dl>
+
+            <p class="form-success__note">Это учебный пример: заявка никуда не отправлена и не сохранилась. В реальном проекте её получил бы администратор студии.</p>
+
+            <button class="btn btn--ghost" type="button" id="edit-request">Изменить заявку</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <strong>Фотостудия «Окно»</strong>
+        <span>Учебный сайт · 2026</span>
+      </div>
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <a href="#pricing">Стоимость</a>
+        <a href="#booking">Бронирование</a>
+        <a href="#top">Наверх ↑</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-labelledby="studio-art-title studio-art-desc">
+  <title id="studio-art-title">Иллюстрация фотостудии</title>
+  <desc id="studio-art-desc">Софтбокс на штативе, окно с тёплым светом и деревянный табурет на фоне синей стены и бежевого пола</desc>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#87a1b2"/>
+      <stop offset="1" stop-color="#738ea1"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ead6b8"/>
+      <stop offset="1" stop-color="#dcc5a1"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe8ae"/>
+      <stop offset="0.55" stop-color="#fbd385"/>
+      <stop offset="1" stop-color="#f2b95f"/>
+    </linearGradient>
+    <linearGradient id="diffuser" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffbf2"/>
+      <stop offset="1" stop-color="#d9d2c4"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1d8" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#fff1d8" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe3a1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe3a1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="glass-clip">
+      <rect x="314" y="46" width="132" height="152" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Стена и пол -->
+  <rect width="560" height="280" fill="url(#wall)"/>
+  <polygon points="0,0 150,0 94,280 0,280" fill="#4e697d" opacity="0.52"/>
+  <polygon points="150,0 170,0 114,280 94,280" fill="#a3bac8" opacity="0.2"/>
+  <ellipse cx="382" cy="118" rx="158" ry="130" fill="url(#glow)"/>
+
+  <rect x="0" y="196" width="560" height="84" fill="url(#floor)"/>
+  <polygon points="314,196 446,196 558,280 250,280" fill="url(#beam)"/>
+
+  <!-- Окно с тёплым светом -->
+  <g>
+    <rect x="300" y="32" width="160" height="166" rx="28" fill="#faf4e8"/>
+    <rect x="300.75" y="32.75" width="158.5" height="164.5" rx="27.25" fill="none" stroke="#e6dccb" stroke-width="1.5"/>
+    <rect x="314" y="46" width="132" height="152" rx="16" fill="url(#sky)"/>
+
+    <g clip-path="url(#glass-clip)">
+      <polygon points="300,100 406,46 438,46 300,140" fill="#ffffff" opacity="0.2"/>
+      <polygon points="352,206 452,132 464,160 386,206" fill="#ffffff" opacity="0.13"/>
+    </g>
+
+    <rect x="314" y="46" width="132" height="152" rx="16" fill="none" stroke="#e5d5ba" stroke-width="1.5"/>
+    <rect x="374" y="46" width="12" height="152" fill="#faf4e8"/>
+    <rect x="314" y="116" width="132" height="12" fill="#faf4e8"/>
+  </g>
+
+  <!-- Табурет -->
+  <g>
+    <ellipse cx="456" cy="262" rx="43" ry="7" fill="#8a7258" opacity="0.26"/>
+    <g fill="none" stroke="#1d3148" stroke-linecap="round">
+      <path d="M434 204 L426 260" stroke-width="8"/>
+      <path d="M478 204 L488 260" stroke-width="8"/>
+      <path d="M430 238 L484 238" stroke-width="5"/>
+    </g>
+    <rect x="414" y="188" width="84" height="17" rx="8.5" fill="#b75d36"/>
+    <rect x="420" y="189" width="72" height="6" rx="3" fill="#d17d52" opacity="0.86"/>
+    <path d="M424 204 H488" fill="none" stroke="#8d4526" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Софтбокс на штативе -->
+  <g>
+    <ellipse cx="188" cy="264" rx="88" ry="9" fill="#8a7258" opacity="0.26"/>
+    <g fill="none" stroke="#1d3148" stroke-linecap="round">
+      <path d="M187 247 L134 276" stroke-width="9"/>
+      <path d="M187 247 L242 276" stroke-width="9"/>
+      <path d="M187 247 L187 278" stroke-width="8"/>
+    </g>
+
+    <path d="M187 125 L192 104" fill="none" stroke="#1d3148" stroke-width="11" stroke-linecap="round"/>
+    <rect x="180" y="112" width="14" height="140" rx="7" fill="#1d3148"/>
+    <circle cx="187" cy="247" r="10" fill="#1d3148"/>
+    <circle cx="189" cy="245" r="2.4" fill="#42607c"/>
+
+    <path d="M124 39 L204 17 L246 74 L168 102 Z" fill="#1c3046"/>
+    <path d="M131 41 L202 21" fill="none" stroke="#3b566f" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+    <path d="M204 17 L236 9 L280 65 L246 74 Z" fill="url(#diffuser)"/>
+    <path d="M204 17 L236 9 L280 65" fill="none" stroke="#fffdf8" stroke-width="1.5" stroke-linejoin="round" opacity="0.7"/>
+    <path d="M204 17 L246 74" fill="none" stroke="#c5bdae" stroke-width="1.5" opacity="0.85"/>
+  </g>
+</svg>
